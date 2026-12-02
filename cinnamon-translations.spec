@@ -1,10 +1,10 @@
 Name:           cinnamon-translations
 Version:        6.8.2
-Release:        1
+Release:        2
 Summary:        Translations for Cinnamon and Nemo
 
 License:        GPLv2+
-URL:            https://cinnamon.linuxmint.com
+URL:            https://github.com/linuxmint/cinnamon-translations
 Source0:        https://github.com/linuxmint/cinnamon-translations/archive/%{version}/%{name}-%{version}.tar.gz
 BuildArch:      noarch
 Group:   Graphical desktop/Other
