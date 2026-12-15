@@ -1,6 +1,6 @@
 Name:           cinnamon-translations
-Version:        6.8.2
-Release:        2
+Version:        6.8.3
+Release:        1
 Summary:        Translations for Cinnamon and Nemo
 
 License:        GPLv2+
